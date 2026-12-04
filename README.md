@@ -7,9 +7,10 @@
 A deterministic English draughts engine for the make.fun 4 KB Python bounty.
 It uses padded bitboards, iterative deepening, principal variation search,
 capture extensions, a transposition table, history ordering and late move
-reductions. Evaluation balances material, promotion, centre control, back-rank
-defence and endgame pursuit. Search uses a fixed node budget; it never reads a
-clock or calls a model.
+reductions. Evaluation balances material, promotion, centre control, mobility,
+back-rank defence and endgame pursuit. A deterministic node bank distributes
+search across the trial's 24 games. The engine never reads a clock or calls a
+model.
 
 ## Run
 
